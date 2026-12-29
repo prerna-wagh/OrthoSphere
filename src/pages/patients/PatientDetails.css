@@ -1,0 +1,222 @@
+
+.patient-details-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  padding: 40px;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #18344f;
+}
+
+.patient-details-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.back-btn {
+  background: white;
+  color: #168f91;
+  border: 1px solid #d9eeeb;
+  padding: 11px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.back-btn:hover {
+  background: #eaf5f4;
+}
+
+.patient-details-card {
+  background: white;
+  border-radius: 14px;
+  padding: 35px;
+  box-shadow: 0 4px 15px rgba(24, 52, 79, 0.04);
+}
+
+.details-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #edf1f5;
+}
+
+.details-avatar {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background: #e3f6f3;
+  color: #168f91;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.details-profile h1 {
+  margin: 15px 0 5px;
+  font-size: 25px;
+}
+
+.details-profile span {
+  color: #8391a3;
+  font-size: 13px;
+}
+
+.details-information {
+  padding-top: 25px;
+}
+
+.details-information h2 {
+  font-size: 18px;
+  margin: 0 0 20px;
+}
+
+.details-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 17px 0;
+  border-bottom: 1px solid #edf1f5;
+}
+
+.details-row span {
+  color: #8391a3;
+  font-size: 13px;
+}
+
+.details-row strong {
+  color: #18344f;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .patient-details-page {
+    padding: 20px 14px;
+  }
+
+  .patient-details-card {
+    padding: 22px;
+  }
+
+  .details-row {
+    flex-direction: column;
+    gap: 7px;
+  }
+  
+}
+
+/* Patient Flags Card */
+
+.patient-flags-card {
+  position: relative;
+  margin-top: 25px;
+  padding: 22px;
+  border: 1px solid #edf1f5;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.patient-flags-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.patient-flags-heading h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.add-patient-flag {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  background: #e3f6f3;
+  color: #168f91;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.add-patient-flag:hover {
+  background: #cceee9;
+}
+
+.assigned-patient-flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.assigned-patient-flags p {
+  color: #8391a3;
+  font-size: 13px;
+  margin: 0;
+}
+
+.assigned-flag {
+  display: inline-block;
+  padding: 8px 13px;
+  border-radius: 5px;
+  color: #18344f;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.patient-flag-dropdown {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #e5eaf0;
+  border-radius: 8px;
+  background: #fbfcfe;
+}
+
+.patient-flag-dropdown h3 {
+  color: #18344f;
+  font-size: 14px;
+  margin: 0 0 12px;
+}
+
+.patient-flag-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 11px;
+  border: none;
+  border-bottom: 1px solid #edf1f5;
+  background: transparent;
+  color: #18344f;
+  text-align: left;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.patient-flag-option:last-child {
+  border-bottom: none;
+}
+
+.patient-flag-option:hover,
+.patient-flag-option.selected {
+  background: #eaf5f4;
+}
+
+.flag-option-color {
+  width: 17px;
+  height: 17px;
+  min-width: 17px;
+  border-radius: 4px;
+}
+
+@media (max-width: 600px) {
+  .patient-flags-card {
+    padding: 18px;
+  }
+}
+

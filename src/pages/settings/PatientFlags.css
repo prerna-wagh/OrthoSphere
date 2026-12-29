@@ -1,0 +1,99 @@
+
+.patient-flags-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.patient-flags-content {
+  padding: 35px 40px;
+}
+
+.patient-flags-title {
+  margin-bottom: 30px;
+}
+
+.patient-flags-title > span {
+  color: #20a99a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.patient-flags-title h1 {
+  color: #18344f;
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.patient-flags-title p {
+  color: #718096;
+  font-size: 14px;
+  margin: 0;
+}
+
+.patient-flags-table-card {
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 12px;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.patient-flags-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.patient-flags-table th {
+  background: #f7f9fc;
+  color: #526579;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.patient-flags-table td {
+  color: #18344f;
+  font-size: 14px;
+  padding: 17px 16px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.patient-flags-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.library-flag-color {
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  border-radius: 5px;
+  vertical-align: middle;
+}
+
+.library-flag-status {
+  display: inline-block;
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.library-flag-status.status-active {
+  background: #e5f7ee;
+  color: #16834e;
+}
+
+.library-flag-status.status-inactive {
+  background: #f0f1f3;
+  color: #697586;
+}
+
+@media (max-width: 768px) {
+  .patient-flags-content {
+    padding: 20px;
+  }
+}

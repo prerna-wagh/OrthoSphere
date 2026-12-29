@@ -1,0 +1,55 @@
+
+.ui-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.ui-modal {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.ui-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 22px;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.ui-modal-header h2 {
+  margin: 0;
+  color: #18344f;
+  font-size: 18px;
+}
+
+.ui-modal-close {
+  border: none;
+  background: transparent;
+  color: #8391a3;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.ui-modal-body {
+  padding: 22px;
+  color: #18344f;
+}
+
+.ui-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 15px 22px;
+  border-top: 1px solid #e5eaf0;
+}

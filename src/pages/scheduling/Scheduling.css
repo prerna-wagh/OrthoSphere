@@ -1,0 +1,75 @@
+.scheduling-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+}
+
+.scheduling-layout {
+  display: flex;
+  gap: 18px;
+  padding: 15px;
+  min-height: calc(100vh - 65px);
+  box-sizing: border-box;
+  width: 100%;
+  align-items: stretch;
+}
+
+/* Left Sidebar */
+.scheduling-sidebar {
+  width: 286px;
+  min-width: 286px;
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 14px;
+  padding: 20px 14px;
+  box-sizing: border-box;
+}
+
+.scheduling-sidebar h3 {
+  margin: 0;
+  font-size: 15px;
+  color: #18344f;
+}
+
+/* Right Workspace */
+.scheduling-main {
+  flex: 1;
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.scheduling-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.scheduling-toolbar h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #18344f;
+}
+
+.appointments-table-container {
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8391a3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .scheduling-layout {
+    flex-direction: column;
+  }
+
+  .scheduling-sidebar {
+    width: 100%;
+    min-width: 0;
+  }
+}

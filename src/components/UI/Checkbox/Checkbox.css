@@ -1,0 +1,21 @@
+
+.ui-checkbox-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #18344f;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.ui-checkbox {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #168f91;
+  cursor: pointer;
+}
+
+.ui-checkbox:disabled {
+  cursor: not-allowed;
+}

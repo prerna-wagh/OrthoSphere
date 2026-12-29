@@ -1,0 +1,28 @@
+
+.ui-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 100%;
+}
+
+.ui-input-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #18344f;
+}
+
+.ui-input {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid #d5dee8;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.ui-input:focus {
+  border-color: #168f91;
+  box-shadow: 0 0 0 2px rgba(22, 143, 145, 0.12);
+}

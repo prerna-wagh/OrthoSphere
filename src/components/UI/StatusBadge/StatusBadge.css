@@ -1,0 +1,34 @@
+
+.ui-status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ui-status-active,
+.ui-status-completed,
+.ui-status-read {
+  background: #e5f7ef;
+  color: #218653;
+}
+
+.ui-status-inactive,
+.ui-status-cancelled {
+  background: #fde8e8;
+  color: #c53030;
+}
+
+.ui-status-scheduled,
+.ui-status-unread {
+  background: #e8f1ff;
+  color: #3269b1;
+}
+
+.ui-status-pending {
+  background: #fff3df;
+  color: #b7791f;
+}

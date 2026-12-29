@@ -1,0 +1,29 @@
+
+.ui-button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ui-button-primary {
+  background: #168f91;
+  color: white;
+}
+
+.ui-button-secondary {
+  background: #e9eef3;
+  color: #18344f;
+}
+
+.ui-button-danger {
+  background: #dc3545;
+  color: white;
+}
+
+.ui-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

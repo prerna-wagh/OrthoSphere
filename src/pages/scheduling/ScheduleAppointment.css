@@ -1,0 +1,127 @@
+.schedule-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 60%;
+  max-width: 100%;
+  height: 100vh;
+  background: #ffffff;
+  box-shadow: -5px 0 25px rgba(0, 0, 0, 0.12);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+}
+
+.schedule-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.schedule-drawer-header h2 {
+  margin: 0;
+  font-size: 19px;
+  color: #18344f;
+}
+
+.schedule-drawer-header button {
+  border: none;
+  background: transparent;
+  font-size: 27px;
+  color: #8391a3;
+  cursor: pointer;
+}
+
+.schedule-form {
+  padding: 20px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}
+.schedule-form .ui-select-group {
+  gap: 9px;
+}
+
+.schedule-form .ui-select {
+  height: 48px;
+  padding: 0 13px;
+}
+
+.schedule-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  width: 100%;
+}
+
+.schedule-field-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.schedule-field-header label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #18344f;
+}
+
+.required {
+  color: #dc3545;
+}
+
+.add-patient-link {
+  border: none;
+  background: transparent;
+  color: #183f68;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.add-patient-link:hover {
+  text-decoration: underline;
+}
+
+.schedule-field select {
+  width: 100%;
+  height: 48px;
+  padding: 0 13px;
+  border: 1px solid #d5dee8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #18344f;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.schedule-field select:focus {
+  border-color: #168f91;
+  box-shadow: 0 0 0 2px rgba(22, 143, 145, 0.12);
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .schedule-drawer {
+    width: 100%;
+  }
+}
+.schedule-two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.schedule-two-column .ui-select {
+  height: 42px;
+  font-size: 13px;
+}
+.schedule-form > .ui-textarea-group {
+  width: 100%;
+}
